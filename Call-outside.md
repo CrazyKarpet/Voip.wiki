@@ -1,7 +1,7 @@
 # Call outside
 2 files need to be change (sip.conf et extensions.conf)
 
-
+`/etc/asterisk/sip.conf` 
 ```less
 [general]
 register => sip12:SecretDeSip12@10.229.38.253
@@ -49,7 +49,8 @@ insecure=port,invite
 context=inc
 ```
 
-```
+`/etc/asterisk/extensions.conf`
+```less
 [general]
 static=yes
 writeprotect=no
