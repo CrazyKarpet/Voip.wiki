@@ -76,3 +76,5 @@ exten => s,1,Log(NOTICE, Incoming call from ${CALLERID(all)})
 exten => s,n,Dial(SIP/1124)
 exten => s,n,Hangup()
 ```
+
+> The context need to be the same
