@@ -1,8 +1,6 @@
 ## Asterisk usage
 
-affiche les erreurs et log en live
-
-(il faut run ça sur un terminal à part)
+> Affiche les erreurs et log en live
 
 ```bash
 sudo asterisk -rvvvvv
