@@ -1,4 +1,4 @@
-# Call outside
+# Call outside of the cpnv network
 2 files need to be change (sip.conf et extensions.conf)
 
 `/etc/asterisk/sip.conf` 
