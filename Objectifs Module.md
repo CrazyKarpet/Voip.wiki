@@ -17,7 +17,12 @@
 ```markdown
 # Cas d'utilisation de différents codecs
 
-Les codecs VoIP sont des algorithmes utilisés pour la compression et la décompression des données audio lors des appels VoIP. Selon si la voix est en analogique ou numérique, il les déchiffre pour que ça soit utilisable par tous.
+Quels codecs utilisés pourquoi ? Mauvais ligne etc
+Codecs Tableau qualité WAN/LAN
+
+Les codecs VoIP sont des algorithmes utilisés pour la compression et la décompression des données audio lors des appels VoIP.
+
+Ce qui transforme l'analogique en numérique est la puce convertiseur analog -> digital ou digital -> analog
 
 # Avantages et inconvénients
 
@@ -38,7 +43,7 @@ MGCP : Ancien protocole de la téléphonie numérique
 Skinny : Protocole Cisco
 
 # Avantages et inconvénients
-
+Check pdf ProtocolesVOIP
 ```
 
 #### Créer, Choisir et modifier des dial-plans sur Asterisk en fonction des CdC
@@ -54,9 +59,15 @@ Skinny : Protocole Cisco
 #### Expliquer le fonctionnement d'un iPBX open source et propriétaire
 
 ```markdown
-# iPBX ?
+# iPBX
 
+Registrer : Asterisk
+	Contient inteligence DialPlan, UserAgent, Protocoles Supportés, Registrar
+	iPBX : Mets en relation les différents tél
 
+Cisco
+
+CdC avec commandes Cisco / Asterisk
 ```
 
 #### Appliquer une configuration sur une infra Cisco pour répondre à un CdC (Physique)
@@ -68,13 +79,31 @@ Skinny : Protocole Cisco
 #### Calculer une bande passante nécessaire pour optimiser une infrastructure VOIP
 
 ```markdown
-# Calcul a faire ?
+# Calcul a faire 
+
+Codec - Partie Voix, en-tête en plus qui charge plus la bande passante
+
+Dans cet exemple le header fait 224 bits
+Le codec envoie des paquets toutes les 20ms
+64kbits = le codec genere ce DATA toute les 20ms
+
+HEADER | DATA
+224 bits * 50 fois/sec (20ms)
+
+Header = 11,2 kbits 
+
+=> total : 64kbits/s + 11,2kbits/s = 75,2kbits/s
 ```
 
-#### Citer les caractéristiques de fonctionement de la téléphonie classique et ISDN
+#### Citer les caractéristiques de fonctionnement de la téléphonie classique et ISDN
 
 ```
+PDF Téléphonie Classique a check
 
+Téléphonie analogique restreint la QOS, besoin de tension éléctrique, contrairemnt au RJ45 de la téléphonie numérique
+la prise RJ11 a quand meme 11 Volt ~
+
+Analog : 2 Fils - Utilisée uniquement utilisé jusqu'a l'ATA, qui traduit en numérique 
 ```
 
 #### Evaluer des infrastructures, proposer et identifier différents problèmes potentiels au niveau de la sécurité et de la QOS
@@ -82,12 +111,15 @@ Skinny : Protocole Cisco
 ```
 QOS = Quality of Services, prioritée de trafic
 
+Schéma, check banda passante, nb clients etc
 
 ```
 
 Analyser et déduire différentes information d'une communication VOIP
 
 ```
+Wireshark communication
 
+Fichier Wireshark a analyser
 ```
 
