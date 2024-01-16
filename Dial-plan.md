@@ -16,6 +16,11 @@ Le but ici est de prendre en compte plusieurs numéros.
 
 Tout d’abord, un pattern doit commencer par un « _ ».
 
+
+
+![image](https://github.com/CrazyKarpet/Voip/assets/47849716/92f15a27-14f3-4b38-8517-6d8863e4ad37)
+
+
 Ensuite, nous pouvons utiliser les caractères suivants :
 
     « X » : correspond aux chiffres de 0 à 9
