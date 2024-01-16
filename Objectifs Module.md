@@ -108,7 +108,81 @@ CdC avec commandes Cisco / Asterisk
 #### Appliquer une configuration sur une infra Cisco pour répondre à un CdC (Physique)
 
 ```markdown
-# Ajouter les pdf de commandes cisco packet tracer
+# Config Louc Cisco Physique
+
+## Router
+
+### DHCP
+ip dhcp excluded-address 192.168.10.1 192.168.10.9
+ip dhcp excluded-address 192.168.20.1 192.168.20.9
+!
+ip dhcp pool DATA_SCOPE
+ network 192.168.10.0 255.255.255.0
+ default-router 192.168.10.1 
+!
+ip dhcp pool VOICE_SCOPE
+ network 192.168.20.0 255.255.255.0
+ default-router 192.168.20.1 
+ option 150 ip 192.168.20.1 
+ 
+ ### Interface config
+ interface GigabitEthernet0/1.10
+ encapsulation dot1Q 10
+ ip address 192.168.10.1 255.255.255.0
+!
+interface GigabitEthernet0/1.20
+ encapsulation dot1Q 20
+ ip address 192.168.20.1 255.255.255.0
+ 
+ ### Créer ignes téléphoniques
+ ephone-dn  1
+ number 2000
+!
+!
+ephone-dn  2
+ number 1000
+!         
+!
+ephone-dn  3
+ number 3000
+ 
+ ### Ajouter des téléphones
+ ephone  1
+ mac-address 0015.F9ED.436D
+ type 7960
+ button  1:1
+!
+!
+!
+ephone  2
+ mac-address 0015.F9ED.47B9
+ type 7960
+ button  1:2
+ 
+ ## Switch
+ ### Config interface
+ interface FastEthernet0/1
+ switchport access vlan 10
+ switchport mode access
+ switchport voice vlan 20
+ spanning-tree portfast
+!
+interface FastEthernet0/2
+ switchport access vlan 10
+ switchport mode access
+ switchport voice vlan 20
+ spanning-tree portfast
+!
+interface FastEthernet0/3
+ switchport access vlan 10
+ switchport mode access
+ switchport voice vlan 20
+ spanning-tree portfast
+!
+!
+interface GigabitEthernet0/1
+ switchport mode trunk
+!
 ```
 
 #### Calculer une bande passante nécessaire pour optimiser une infrastructure VOIP
