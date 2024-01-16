@@ -64,8 +64,17 @@ Check pdf ProtocolesVOIP
 
 ${12345:2} = 345 - Retire les 2 premiers
 ${12345:-2} = 123 - Retire les 2 derniers
-${12345:2:1} = 45
-${12345:-3:2} = 34
+${12345:2:1} = 3 - A partir du 2ème :2, garde :1 
+${12345:-3:2} = 34 - A partir du 3ème depuis la fin :-3, garde :2
+
+La personne tape le chiffre avant le = ce qui est après le = est envoyé au Dial
+
+Exemple avec un vrai numéro de tél : 
+
+Si on tape 078'700'49'05 dans le tél
+${0787004905} => Dial (SIP/41${EXTEN:1})
+
+# Paternes
 
 « X » : correspond aux chiffres de 0 à 9 
 « Z » : correspond aux nombres de 1 à 9
@@ -75,6 +84,11 @@ ${12345:-3:2} = 34
 
 10[0-2]x = 1000 -> 1029
 _07[6-9]. = mobile en suisse
+
+Exemple utilisation :
+exten => _07[6-9]. ,1, Dial (SIP/41${EXTEN:1})@trunk
+
+@trunk l'envoie a la gateway voip
 ```
 
 #### Expliquer le fonctionnement d'un iPBX open source et propriétaire
