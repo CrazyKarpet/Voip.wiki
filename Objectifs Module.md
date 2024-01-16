@@ -62,7 +62,7 @@ Check pdf ProtocolesVOIP
 
 # Manipulation d'extension
 
-${12345:2} = 345 - Prend les 2 premiers
+${12345:2} = 345 - Retire les 2 premiers
 ${12345:-2} = 123 - Retire les 2 derniers
 ${12345:2:1} = 2 3
 ${12345:-3:2} = 34
