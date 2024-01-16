@@ -26,12 +26,12 @@
 ```markdown
 # Cas d'utilisation de différents codecs
 
-Quels codecs utilisés pourquoi ? Mauvais ligne etc
-Codecs Tableau qualité WAN/LAN
+Quels codecs utilisés pourquoi ?
+- Mauvais ligne etc, pas utiliser un codec qui a une bande passante théorique nécessaire élevée (64kbit) au lieu d'une plus limitée (5-7kbit)
 
 Les codecs VoIP sont des algorithmes utilisés pour la compression et la décompression des données audio lors des appels VoIP.
 
-Ce qui transforme l'analogique en numérique est la puce convertiseur analog -> digital ou digital -> analog
+Ce qui transforme l'analogique en numérique est la puce DAC, convertiseur analog -> digital ou digital -> analog
 
 # Avantages et inconvénients
 
@@ -102,11 +102,15 @@ CdC avec commandes Cisco / Asterisk
 ```markdown
 # Calcul a faire 
 
-Codec - Partie Voix, ajoute un en-tête en plus qui charge plus la bande passante
+Codec - Gère la partie voix (DATA), ajoute un en-tête en plus qui charge plus la bande passante
 
 Dans cet exemple le header fait 224 bits
 Le codec envoie des paquets toutes les 20ms
 64kbits = le codec genere ce DATA toute les 20ms
+
+20 ms = 0.02 secondes
+1 seconde / 0.02 = 50
+Donc il envoie des paquets 50 fois par seconde
 
 HEADER | DATA
 224 bits * 50 fois/sec (20ms)
