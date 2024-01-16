@@ -6,7 +6,7 @@ Comme nous l’avons vu, nous pouvons spécifier un numéro bien précis.
 ```
 exten => 199,1,Answer()
 ```
- 
+
 
 Ou bien, nous pouvons spécifier un pattern.
 
@@ -30,6 +30,7 @@ Ensuite, nous pouvons utiliser les caractères suivants :
 
  
 
+
 Nous pouvons aussi utiliser les crochets.
 
 [1-5] correspond aux nombre de 1 à 5.
@@ -45,14 +46,14 @@ exten => _[123].[7-9],1,Answer()
 
 Cette extension englobe tous les numéros commençant par 1, 2 ou 3, et qui finissent par 7, 8 ou 9.
 
- 
+
 ```
 exten => _0XXXXXXXXX,1, Answer()
 ```
 
 Cette extension correspond à tous les numéros à 10 chiffres, qui commencent par 0.
 
- 
+
 ```
 exten => _1[0-8]X,1,Answer()
 ```

@@ -16,7 +16,7 @@
 
 **##** **Exemple Codecs**
 
-| codec       | Bande passante utilisé | théorique | délai | qualité |
+| codec       | Bande passante utilisé, avec header | théorique | délai | qualité |
 | ------------------ | ---------------------- | ---------- | ----- | ------- |
 | LAN{G711a     | 85 kbit/s       | 64 kbit/s |    | >20%  |
 | LAN{G711u     | 85 kbit/s       | 64 kbit/s |    | >20%  |
@@ -26,7 +26,7 @@
 ```markdown
 # Cas d'utilisation de différents codecs
 
-Quels codecs utilisés pourquoi ?
+Quels codecs utilisés et pourquoi ?
 - Mauvais ligne etc, pas utiliser un codec qui a une bande passante théorique nécessaire élevée (64kbit) au lieu d'une plus limitée (5-7kbit)
 
 Les codecs VoIP sont des algorithmes utilisés pour la compression et la décompression des données audio lors des appels VoIP.
