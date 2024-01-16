@@ -59,8 +59,19 @@ Check pdf ProtocolesVOIP
 
 ```markdown
 # Modifications dans le extention.conf
-## Exo a faire ?
 
+# Manipulation d'extension
+
+${12345:2} = 345 - Prend les 2 premiers
+${12345:-2} = 123 - Retire les 2 derniers
+${12345:2:1} = 2 3
+${12345:-3:2} = 34
+
+X = {0 . . . 9}
+N = {2 . . . 9}
+. = {0 . . . 9} mais autant que possible
+10 [0-2]x = 1000 - 1029
+_07[6-9]. = mobile en suisse
 
 
 ```
