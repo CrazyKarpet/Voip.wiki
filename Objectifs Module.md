@@ -17,7 +17,10 @@
 ```markdown
 # Cas d'utilisation de différents codecs
 
-Les codecs VoIP sont des algorithmes utilisés pour la compression et la décompression des données audio lors des appels VoIP. Selon si la voix est en analogique ou ?
+Les codecs VoIP sont des algorithmes utilisés pour la compression et la décompression des données audio lors des appels VoIP. Selon si la voix est en analogique ou numérique, il les déchiffre pour que ça soit utilisable par tous.
+
+# Avantages et inconvénients
+
 ```
 
 #### Citer et décrire les cas d'utilisation de différents protocoles de VOIP, ainsi que les avantages et inconvénients
