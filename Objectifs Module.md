@@ -108,7 +108,7 @@ CdC avec commandes Cisco / Asterisk
 #### Appliquer une configuration sur une infra Cisco pour répondre à un CdC (Physique)
 
 ```markdown
-
+# Ajouter les pdf de commandes cisco packet tracer
 ```
 
 #### Calculer une bande passante nécessaire pour optimiser une infrastructure VOIP
@@ -156,7 +156,7 @@ Schéma, check banda passante, nb clients etc
 
 ```
 
-Analyser et déduire différentes information d'une communication VOIP
+#### Analyser et déduire différentes information d'une communication VOIP
 
 ```
 Wireshark communication
