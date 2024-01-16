@@ -14,6 +14,15 @@
 
 #### Citer et décrire les cas d'utilisation de différents codecs , ainsi que leur avantages et inconvénients
 
+**##** **Exemple Codecs**
+
+| codec       | Bande passante utilisé | théorique | délai | qualité |
+| ------------------ | ---------------------- | ---------- | ----- | ------- |
+| LAN{G711a     | 85 kbit/s       | 64 kbit/s |    | >20%  |
+| LAN{G711u     | 85 kbit/s       | 64 kbit/s |    | >20%  |
+| WAN{G723 (licence) |            | 5-7 kbit/s |    | >50%  |
+| WAN{G729 (free)  |            | 8 kbit/s  |    |     |
+
 ```markdown
 # Cas d'utilisation de différents codecs
 
@@ -81,7 +90,7 @@ CdC avec commandes Cisco / Asterisk
 ```markdown
 # Calcul a faire 
 
-Codec - Partie Voix, en-tête en plus qui charge plus la bande passante
+Codec - Partie Voix, ajoute un en-tête en plus qui charge plus la bande passante
 
 Dans cet exemple le header fait 224 bits
 Le codec envoie des paquets toutes les 20ms
