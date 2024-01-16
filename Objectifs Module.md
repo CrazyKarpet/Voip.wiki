@@ -64,16 +64,17 @@ Check pdf ProtocolesVOIP
 
 ${12345:2} = 345 - Retire les 2 premiers
 ${12345:-2} = 123 - Retire les 2 derniers
-${12345:2:1} = 2 3
+${12345:2:1} = 45
 ${12345:-3:2} = 34
 
-X = {0 . . . 9}
-N = {2 . . . 9}
-. = {0 . . . 9} mais autant que possible
-10 [0-2]x = 1000 - 1029
+« X » : correspond aux chiffres de 0 à 9 
+« Z » : correspond aux nombres de 1 à 9
+« N » : correspond aux nombres de 2 à 9
+« . » : correspond à un ou plusieurs chiffres
+« ! » : correspond à zéro ou plusieurs chiffres
+
+10[0-2]x = 1000 -> 1029
 _07[6-9]. = mobile en suisse
-
-
 ```
 
 #### Expliquer le fonctionnement d'un iPBX open source et propriétaire
@@ -114,6 +115,8 @@ Header = 11,2 kbits
 
 => total : 64kbits/s + 11,2kbits/s = 75,2kbits/s
 ```
+
+![image-20240116101227293](assets/image-20240116101227293.png)
 
 #### Citer les caractéristiques de fonctionnement de la téléphonie classique et ISDN
 
