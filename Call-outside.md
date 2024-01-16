@@ -76,5 +76,5 @@ exten => s,1,Log(NOTICE, Incoming call from ${CALLERID(all)})
 exten => s,n,Dial(SIP/1124)
 exten => s,n,Hangup()
 ```
-
+;"exten => _00XXXXXXXXX,n,Dial(SIP/${EXTEN:1}@sip12)" ->  le ":1" signifie que on retire le premier chiffre
 > The context need to be the same
