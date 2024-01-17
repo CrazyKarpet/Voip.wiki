@@ -1,4 +1,4 @@
-![image](https://github.com/CrazyKarpet/Voip/assets/70370923/e0f210e8-6904-4136-a291-cf3ae7ef9309)
+![image](assets/e0f210e8-6904-4136-a291-cf3ae7ef9309.png)
 
 
 Comme nous l’avons vu, nous pouvons spécifier un numéro bien précis.
@@ -29,6 +29,7 @@ Ensuite, nous pouvons utiliser les caractères suivants :
     « ! » : correspond à zéro ou plusieurs chiffres
 
  
+
 
 
 Nous pouvons aussi utiliser les crochets.
@@ -63,4 +64,4 @@ Cette extension englobe tous les numéros de 100 à 189. Ainsi nous pouvons gard
 
 
 
-![image](https://github.com/CrazyKarpet/Voip/assets/47849716/92f15a27-14f3-4b38-8517-6d8863e4ad37)
+![image](assets/92f15a27-14f3-4b38-8517-6d8863e4ad37.png)
