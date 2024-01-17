@@ -337,12 +337,6 @@ La bande passante- de la partie audio égale au débit binaire du codec utilisé
 L’entête a une taille fixe de 58 octets. La bande passante se calcule selon le codec comme suit : La Bande Passante pour l’entête= Taille de l’entête * PPS
 
 PPS= PPS représente le nombre de paquets par seconde devant être transmis pour assurer le débit binaire du Codec. Par exemple pour une communication G.711 avec une charge utile vocale par paquet de 160 octets, 50 paquets par seconde devront être transmis pour respecter le débit de 64 Kbit/s [50 pps = (64 Kbps) / (160 octets par paquet)].
-
-Exemple de Calcul pour le G.711 :
-
-La bande passante totale utilisée par un appel= (58850) .10 -3+ 64=87.2 Kbps.
-
-Ce qui implique, pour une minute d’appel 5.2 Mbits est utilisée.
 ```
 
 #### Citer les caractéristiques de fonctionnement de la téléphonie classique et ISDN
